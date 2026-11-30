@@ -101,4 +101,4 @@ A full disc dump or a trimmed xiso both work, since only the `default.xbe` insid
 ## Credits
 - [Xbox XBE Recomp](https://github.com/TGP482/XboxXBE-Recomp) - Recompiler Tool
 - [RDR-XBERecomp](https://github.com/TGP482/RDR-XBERecomp) - For References
-- [SoLA Fusion Fix](https://fusionfix.io/games/truecrimesola) - For References
+- [SoLA Fusion Fix](https://fusionfix.io/games/truecrimesola) - For References and Inspirations for Necessary Configs
